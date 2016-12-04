@@ -10,18 +10,20 @@ Tronxy X3 - Tutorial & Tips
 * Tronxy X3 Autolevel (Marlin) Firmware - https://github.com/TronxyX3/TronxyX3_MarlinV1_Autolevel
 * Tronxy X3 non Autolevel (Repetier) Firmware - https://github.com/TronxyX3/tronxy-x3-repetier-firmware
 
-## 3D Printed Parts
+## 3D Printed Mod
 
 * Tronxy X3 Addons and Mod - http://www.thingiverse.com/thing:1852803
 * Tronxy X3 Supercooler - http://www.thingiverse.com/thing:1906391
 * Noise Isolation Feet - http://www.thingiverse.com/thing:1900620
-* 40 MM Fan Shroud - http://www.thingiverse.com/thing:1905198
 * X Endstop Mount for Tronxy X3 - http://www.thingiverse.com/thing:1906501
 
-# 3D Printed Spareparts
+## 3D Printed Spareparts
 
 * Z Axis Holder Left - https://github.com/TronxyX3/Tronxy_X3_Replacement_Parts/blob/master/x3-l.stl
-* Z Acis Holder Right - https://github.com/TronxyX3/Tronxy_X3_Replacement_Parts/blob/master/x3-r.stl
+* Z Axis Holder Right - https://github.com/TronxyX3/Tronxy_X3_Replacement_Parts/blob/master/x3-r.stl
+* Belt Pulley Mount - http://www.thingiverse.com/download:2892342
+* X Endstop Mount - http://www.thingiverse.com/thing:1906501
+* 40 MM Fan Shroud - http://www.thingiverse.com/thing:1905198
 
 ## Forum
 
