@@ -12,3 +12,7 @@ Tronxy X3 - Tutorial & Tips
 * Noise Isolation Feet - http://www.thingiverse.com/thing:1900620
 * 40 MM Fan Shroud - http://www.thingiverse.com/thing:1905198
 * X Endstop Mount for Tronxy X3 - http://www.thingiverse.com/thing:1906501
+
+## Forum
+
+* Tronxy X3 FB User Group - https://www.facebook.com/groups/1119103791478149/
