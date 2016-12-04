@@ -1,5 +1,11 @@
 Tronxy X3 - Tutorial & Tips
 
+## Tips
 
 * Bed Leveling - https://www.youtube.com/watch?v=ED1Gxvw2Rmw
 * Backup Current Melzi Firmware - http://forums.reprap.org/read.php?13,615584
+
+## 3D Printed Parts
+
+* Tronxy X3 Addons and Mod - http://www.thingiverse.com/thing:1852803
+* Tronxy X3 Supercooler - http://www.thingiverse.com/thing:1906391
