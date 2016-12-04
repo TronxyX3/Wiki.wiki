@@ -16,7 +16,7 @@ Nozzle Diameter: 0.4 mm
 
 ## Tips
 
-* Bed Leveling - https://www.youtube.com/watch?v=ED1Gxvw2Rmw
+* Bed Leveling (need to do this even you have autolevel) - https://www.youtube.com/watch?v=ED1Gxvw2Rmw
 * Backup Current Melzi Firmware - http://forums.reprap.org/read.php?13,615584
 
 ## Firmware
