@@ -1,4 +1,4 @@
-# Tronxy X3 - Resources, Tutorials & Tips
+# Tronxy X3 Prusa I3 - Resources, Tutorials & Tips
 
 ![](http://i.imgur.com/srZi1v6.png)
 (rear view + cable management)
