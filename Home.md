@@ -3,6 +3,7 @@ Tronxy X3 - Tutorial & Tips
 ## Specifications:
 
 ![](http://i.imgur.com/srZi1v6.png)
+(cable management)
 
 ```
 Layer Thickness : 0.06-0.4 mm
