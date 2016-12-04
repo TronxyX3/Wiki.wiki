@@ -1,6 +1,7 @@
 Tronxy X3 - Tutorial & Tips
 
-Specifications:
+## Specifications:
+```
 Layer Thickness : 0.06-0.4 mm
 Material Diameter: 1.75 mm
 Nozzle Temp: 170-275 C
@@ -8,7 +9,7 @@ Heatbed Temp: 40-110 C
 Print Speed: 20-180 mm/s
 Print Accuracy: X/Y Axis: 0.012 mm, Z Axis 0.004 mm
 Nozzle Diameter: 0.4 mm
-
+```
 
 ## Tips
 
