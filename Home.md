@@ -11,3 +11,4 @@ Tronxy X3 - Tutorial & Tips
 * Tronxy X3 Supercooler - http://www.thingiverse.com/thing:1906391
 * Noise Isolation Feet - http://www.thingiverse.com/thing:1900620
 * 40 MM Fan Shroud - http://www.thingiverse.com/thing:1905198
+* X Endstop Mount for Tronxy X3 - http://www.thingiverse.com/thing:1906501
