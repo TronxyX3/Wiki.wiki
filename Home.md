@@ -5,6 +5,11 @@ Tronxy X3 - Tutorial & Tips
 * Bed Leveling - https://www.youtube.com/watch?v=ED1Gxvw2Rmw
 * Backup Current Melzi Firmware - http://forums.reprap.org/read.php?13,615584
 
+## Firmware
+
+* Tronxy X3 Autolevel (Marlin) Firmware - https://github.com/TronxyX3/TronxyX3_MarlinV1_Autolevel
+* Tronxy X3 non Autolevel (Repetier) Firmware - https://github.com/TronxyX3/tronxy-x3-repetier-firmware
+
 ## 3D Printed Parts
 
 * Tronxy X3 Addons and Mod - http://www.thingiverse.com/thing:1852803
