@@ -21,6 +21,7 @@ Tronxy X3 - Tutorial & Tips
 
 * Z Axis Holder Left - https://github.com/TronxyX3/Tronxy_X3_Replacement_Parts/blob/master/x3-l.stl
 * Z Axis Holder Right - https://github.com/TronxyX3/Tronxy_X3_Replacement_Parts/blob/master/x3-r.stl
+* Z Axis Holder R/L Improved - https://cad.onshape.com/documents/7182963e5c89844cc90da337/w/fac63ecf2ec3ffd361512b07/e/77da66ff3b52831233f2110e
 * Belt Pulley Mount - http://www.thingiverse.com/download:2892342
 * X Endstop Mount - http://www.thingiverse.com/thing:1906501
 * 40 MM Fan Shroud - http://www.thingiverse.com/thing:1905198
