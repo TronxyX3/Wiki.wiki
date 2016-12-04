@@ -13,6 +13,11 @@ Tronxy X3 - Tutorial & Tips
 * 40 MM Fan Shroud - http://www.thingiverse.com/thing:1905198
 * X Endstop Mount for Tronxy X3 - http://www.thingiverse.com/thing:1906501
 
+# 3D Printed Spareparts
+
+* Z Axis Holder Left - https://github.com/TronxyX3/Tronxy_X3_Replacement_Parts/blob/master/x3-l.stl
+* Z Acis Holder Right - https://github.com/TronxyX3/Tronxy_X3_Replacement_Parts/blob/master/x3-r.stl
+
 ## Forum
 
 * Tronxy X3 FB User Group - https://www.facebook.com/groups/1119103791478149/
