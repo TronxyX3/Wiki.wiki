@@ -34,6 +34,7 @@ Nozzle Diameter: 0.4 mm
 * Tronxy X3 Supercooler - http://www.thingiverse.com/thing:1906391
 * Noise Isolation Feet - http://www.thingiverse.com/thing:1900620
 * X Endstop Mount for Tronxy X3 - http://www.thingiverse.com/thing:1906501
+* Thumbwheel for M3 nut - http://www.thingiverse.com/thing:1828326
 
 ## 3D Printed Spareparts
 
