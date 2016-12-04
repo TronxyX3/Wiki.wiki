@@ -25,6 +25,10 @@ Nozzle Diameter: 0.4 mm
 * Tronxy X3 Autolevel (Marlin) Firmware - https://github.com/TronxyX3/TronxyX3_MarlinV1_Autolevel
 * Tronxy X3 non Autolevel (Repetier) Firmware - https://github.com/TronxyX3/tronxy-x3-repetier-firmware
 
+# Manual
+
+* Tronxy X3A Manual (from manufacturer) - https://github.com/TronxyX3/Tronxy_X3A_Files/
+
 ## 3D Printed Mod
 
 * Tronxy X3 Addons and Mod - http://www.thingiverse.com/thing:1852803
