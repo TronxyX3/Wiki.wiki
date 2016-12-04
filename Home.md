@@ -1,4 +1,4 @@
-Tronxy X3 - Resources, Tutorials & Tips
+# Tronxy X3 - Resources, Tutorials & Tips
 
 ## Specifications:
 
