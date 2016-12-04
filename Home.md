@@ -1,1 +1,5 @@
-Welcome to the Wiki wiki!
+Tronxy X3 - Tutorial & Tips
+
+
+* Bed Leveling - https://www.youtube.com/watch?v=ED1Gxvw2Rmw
+* Backup Current Melzi Firmware - http://forums.reprap.org/read.php?13,615584
