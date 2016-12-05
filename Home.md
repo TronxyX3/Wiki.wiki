@@ -45,6 +45,10 @@ Nozzle Diameter: 0.4 mm
 * X Endstop Mount - http://www.thingiverse.com/thing:1906501
 * 40 MM Fan Shroud - http://www.thingiverse.com/thing:1905198
 
+## Bug Fix
+
+* Belt tensioner issues from sloppy design - https://www.facebook.com/media/set/?set=oa.1230893086965885&type=1
+
 ## Forum
 
 * Tronxy X3 FB User Group - https://www.facebook.com/groups/1119103791478149/
