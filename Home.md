@@ -3,7 +3,7 @@
 ![](http://i.imgur.com/srZi1v6.png)
 (rear view + cable management)
 
-## Specifications:
+## Printer Specifications:
 ```
 Layer Thickness : 0.06-0.4 mm
 Material Diameter: 1.75 mm
