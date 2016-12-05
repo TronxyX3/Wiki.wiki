@@ -36,6 +36,11 @@ Nozzle Diameter: 0.4 mm
 * X Endstop Mount for Tronxy X3 - http://www.thingiverse.com/thing:1906501
 * Thumbwheel for M3 nut - http://www.thingiverse.com/thing:1828326
 
+## General Mod
+
+* Fix Belt tensioner issues from sloppy design - https://www.facebook.com/media/set/?set=oa.1230893086965885&type=1
+* Smiley Slot for pulley - https://www.facebook.com/media/set/?set=oa.1230899563631904&type=1
+
 ## 3D Printed Spareparts
 
 * Z Axis Holder Left - https://github.com/TronxyX3/Tronxy_X3_Replacement_Parts/blob/master/x3-l.stl
@@ -44,10 +49,6 @@ Nozzle Diameter: 0.4 mm
 * Belt Pulley Mount - http://www.thingiverse.com/download:2892342
 * X Endstop Mount - http://www.thingiverse.com/thing:1906501
 * 40 MM Fan Shroud - http://www.thingiverse.com/thing:1905198
-
-## Bug Fix
-
-* Belt tensioner issues from sloppy design - https://www.facebook.com/media/set/?set=oa.1230893086965885&type=1
 
 ## Forum
 
