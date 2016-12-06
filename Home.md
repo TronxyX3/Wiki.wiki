@@ -52,10 +52,7 @@ Nozzle Diameter: 0.4 mm
 * 40 MM Fan Shroud - http://www.thingiverse.com/thing:1905198
 * Z Mounts - http://www.thingiverse.com/thing:1939046
 
-## Thingiverse
-
-http://www.thingiverse.com/tag:Tronxy_X3
-
-## Forum
+## User Group
 
 * Tronxy X3 FB User Group - https://www.facebook.com/groups/1119103791478149/
+* Thingiverse - http://www.thingiverse.com/tag:Tronxy_X3
