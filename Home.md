@@ -50,7 +50,7 @@ Nozzle Diameter: 0.4 mm
 * Belt Pulley Mount - http://www.thingiverse.com/download:2892342
 * X Endstop Mount - http://www.thingiverse.com/thing:1906501
 * 40 MM Fan Shroud - http://www.thingiverse.com/thing:1905198
-
+* Z Mounts - http://www.thingiverse.com/thing:1939046
 
 ## Thingiverse
 
