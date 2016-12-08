@@ -19,7 +19,7 @@ Nozzle Diameter: 0.4 mm
 * Bed Leveling (need to do this even you have autolevel) - https://www.youtube.com/watch?v=ED1Gxvw2Rmw
 * Backup Current Melzi Firmware - http://forums.reprap.org/read.php?13,615584
 * Fix common mistakes - http://support.3dverkstan.se/article/23-a-visual-ultimaker-troubleshooting-guide
-
+* Troubleshooting print - https://all3dp.com/common-3d-printing-problems-3d-printer-troubleshooting-guide/
 ## Firmware
 
 * Tronxy X3 Autolevel (Marlin) Firmware - https://github.com/TronxyX3/TronxyX3_MarlinV1_Autolevel
