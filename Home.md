@@ -37,6 +37,7 @@ Nozzle Diameter: 0.4 mm
 * X Endstop Mount for Tronxy X3 - http://www.thingiverse.com/thing:1906501
 * Thumbwheel for M3 nut - http://www.thingiverse.com/thing:1828326
 * E3d v6 openbuilds large gantry support with pl-08n sensor  - http://www.thingiverse.com/thing:1902194
+* Tronxy X3 Legs - https://www.thingiverse.com/thing:1979601
 
 ## General Mod
 
