@@ -47,6 +47,7 @@ Nozzle Diameter: 0.4 mm
 
 * Fix Belt tensioner issues from sloppy design - https://www.facebook.com/media/set/?set=oa.1230893086965885&type=1
 * Smiley Slot for pulley - https://www.facebook.com/media/set/?set=oa.1230899563631904&type=1
+* Add Glass Bed - http://3dprinterwiki.info/wiki/wanhao-duplicator-i3/duplicator-i3-basic-mods/adding-a-glass-bed/
 
 ## 3D Printed Spareparts
 
