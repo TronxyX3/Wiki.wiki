@@ -20,9 +20,12 @@ Nozzle Diameter: 0.4 mm
 * Backup Current Melzi Firmware - http://forums.reprap.org/read.php?13,615584
 * Fix common mistakes - http://support.3dverkstan.se/article/23-a-visual-ultimaker-troubleshooting-guide
 * Troubleshooting print - https://all3dp.com/common-3d-printing-problems-3d-printer-troubleshooting-guide/
+
 ## Firmware
 
 * Tronxy X3 Autolevel (Marlin) Firmware - https://github.com/TronxyX3/TronxyX3_MarlinV1_Autolevel
+* Tronxy X3 Autolevel (Marlin) HEX File (dumped from board) - https://raw.githubusercontent.com/TronxyX3/Tronxy_X3A_Files/master/TronxyX3_Autolevel_Marlin.hex
+
 * Tronxy X3 non Autolevel (Repetier) Firmware - https://github.com/TronxyX3/tronxy-x3-repetier-firmware
 
 ## Manual
