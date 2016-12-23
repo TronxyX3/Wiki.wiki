@@ -14,9 +14,10 @@ Print Accuracy: X/Y Axis: 0.012 mm, Z Axis 0.004 mm
 Nozzle Diameter: 0.4 mm
 ```
 
-## Tips
+## General 3D Printing Tips
 
 * Bed Leveling (need to do this even you have autolevel) - https://www.youtube.com/watch?v=ED1Gxvw2Rmw
+* Bed Leveling & Adhesion - https://www.youtube.com/shared?ci=6Q-KUbrzR-E
 * Fix common mistakes - http://support.3dverkstan.se/article/23-a-visual-ultimaker-troubleshooting-guide
 * Troubleshooting print - https://all3dp.com/common-3d-printing-problems-3d-printer-troubleshooting-guide/
 
