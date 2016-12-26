@@ -20,3 +20,10 @@
 ### restore firmware
 
 `/Users/xcorex/Library/Arduino15/packages/arduino/tools/avrdude/6.0.1-arduino5/bin/avrdude -C/Users/xcorex/Library/Arduino15/packages/arduino/tools/avrdude/6.0.1-arduino5/etc/avrdude.conf -v -patmega1284p -cusbasp -Pusb -Uflash:w:TronxyX3_Autolevel_FIRMWARE.hex:i `
+
+
+## Backup / Restore with Arduino UNO
+
+Program uno with "Arduino as ISP" sketch from examples
+
+`/Applications/Arduino.app/Contents/Java/hardware/tools/avr/bin/avrdude -C/Applications/Arduino.app/Contents/Java/hardware/tools/avr/etc/avrdude.conf -c avrisp -P /dev/cu.usbmodem1411  -b 19200 -p m1284p -Uflash:w:TronxyX3_Autolevel_FIRMWARE.hex:i`
