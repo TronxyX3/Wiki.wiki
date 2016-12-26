@@ -13,3 +13,5 @@
 
 
 ## Restore EEPROM and FIRMWARE
+
+`/Users/xcorex/Library/Arduino15/packages/arduino/tools/avrdude/6.0.1-arduino5/bin/avrdude -C/Users/xcorex/Library/Arduino15/packages/arduino/tools/avrdude/6.0.1-arduino5/etc/avrdude.conf -v -patmega1284p -cusbasp -Pusb -Uflash:w:TronxyX3_Autolevel_FIRMWARE.hex:i `
