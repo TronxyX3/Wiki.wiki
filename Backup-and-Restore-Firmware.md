@@ -26,6 +26,13 @@
 
 Program uno with "Arduino as ISP" sketch from examples
 
+### Backup
+
+`MANTICORE:~ xcorex$ /Users/xcorex/Library/Arduino15/packages/arduino/tools/avrdude/6.0.1-arduino5/bin/avrdude -C/Users/xcorex/Library/Arduino15/packages/arduino/tools/avrdude/6.0.1-arduino5/etc/avrdude.conf -v -patmega1284p -cstk500v1 -P/dev/cu.usbmodem1411 -b19200 -U flash:r:TronxyX3_TESTE.hex:i
+`
+
+### Restore
+
 `/Applications/Arduino.app/Contents/Java/hardware/tools/avr/bin/avrdude -C/Applications/Arduino.app/Contents/Java/hardware/tools/avr/etc/avrdude.conf -c avrisp -P /dev/cu.usbmodem1411  -b 19200 -p m1284p -Uflash:w:TronxyX3_Autolevel_FIRMWARE.hex:i`
 
 
