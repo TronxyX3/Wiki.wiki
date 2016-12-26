@@ -1,3 +1,8 @@
+## Usbasp Pinout
+
+
+![](blob:https://imgur.com/c3e7cd90-ac6b-4009-90de-568459117551)
+
 
 ## Backup EEPROM and FIRMWARE
 
