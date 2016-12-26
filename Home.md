@@ -1,4 +1,4 @@
-# Tronxy X3 Prusa I3 - Resources, Tutorials & Tips
+# Tronxy X3 - Resources, Tutorials & Tips
 
 
 ![](https://i.imgur.com/Oyq7Ib4.png)
