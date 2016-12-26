@@ -32,7 +32,7 @@ Program uno with "Arduino as ISP" sketch from examples
 
 ### Restore
 
-`/Applications/Arduino.app/Contents/Java/hardware/tools/avr/bin/avrdude -C/Applications/Arduino.app/Contents/Java/hardware/tools/avr/etc/avrdude.conf -c avrisp -P /dev/cu.usbmodem1411  -b 19200 -p m1284p -Uflash:w:TronxyX3_Autolevel_FIRMWARE.hex:i`
+`/Users/xcorex/Library/Arduino15/packages/arduino/tools/avrdude/6.0.1-arduino5/bin/avrdude -C/Users/xcorex/Library/Arduino15/packages/arduino/tools/avrdude/6.0.1-arduino5/etc/avrdude.conf -v -patmega1284p -cstk500v1 -P/dev/cu.usbmodem1411 -b19200 -Uflash:w:/var/folders/x6/17svhgds0x7889jbwj0rb4y80000gp/T/build9bfbb337bcfd6031d580e1c6121c2207.tmp/Marlin.ino.hex:i`
 
 
 `/Users/xcorex/Library/Arduino15/packages/arduino/tools/avrdude/6.0.1-arduino5/bin/avrdude -C/Users/xcorex/Library/Arduino15/packages/arduino/tools/avrdude/6.0.1-arduino5/etc/avrdude.conf -v -patmega1284p -cstk500v1 -P/dev/cu.usbmodem1411 -b19200 -Uflash:w:/var/folders/x6/17svhgds0x7889jbwj0rb4y80000gp/T/build9bfbb337bcfd6031d580e1c6121c2207.tmp/Marlin.ino.hex:i `
