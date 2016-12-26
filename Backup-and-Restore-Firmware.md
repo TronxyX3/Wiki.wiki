@@ -32,7 +32,7 @@ Program uno with "Arduino as ISP" sketch from examples
 
 ### Restore
 
-`/Users/xcorex/Library/Arduino15/packages/arduino/tools/avrdude/6.0.1-arduino5/bin/avrdude -C/Users/xcorex/Library/Arduino15/packages/arduino/tools/avrdude/6.0.1-arduino5/etc/avrdude.conf -v -patmega1284p -cstk500v1 -P/dev/cu.usbmodem1411 -b19200 -Uflash:w:/var/folders/x6/17svhgds0x7889jbwj0rb4y80000gp/T/build9bfbb337bcfd6031d580e1c6121c2207.tmp/Marlin.ino.hex:i`
+`/Users/xcorex/Library/Arduino15/packages/arduino/tools/avrdude/6.0.1-arduino5/bin/avrdude -C/Users/xcorex/Library/Arduino15/packages/arduino/tools/avrdude/6.0.1-arduino5/etc/avrdude.conf -v -patmega1284p -cstk500v1 -P/dev/cu.usbmodem1411 -b19200 -Uflash:w:TronxyX3_TESTE.hex:i`
 
 
 `/Users/xcorex/Library/Arduino15/packages/arduino/tools/avrdude/6.0.1-arduino5/bin/avrdude -C/Users/xcorex/Library/Arduino15/packages/arduino/tools/avrdude/6.0.1-arduino5/etc/avrdude.conf -v -patmega1284p -cstk500v1 -P/dev/cu.usbmodem1411 -b19200 -Uflash:w:/var/folders/x6/17svhgds0x7889jbwj0rb4y80000gp/T/build9bfbb337bcfd6031d580e1c6121c2207.tmp/Marlin.ino.hex:i `
