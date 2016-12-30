@@ -24,7 +24,7 @@ Nozzle Diameter: 0.4 mm
 * Fix common mistakes - http://support.3dverkstan.se/article/23-a-visual-ultimaker-troubleshooting-guide
 * Troubleshooting print - https://all3dp.com/common-3d-printing-problems-3d-printer-troubleshooting-guide/
 * Troubleshooting print (nice, summarized) - https://www.simplify3d.com/support/print-quality-troubleshooting/#not-extruding-enough-plastic
-
+# Cleaning out clogged nozzle - https://m.youtube.com/watch?v=g8uvh6kvr54
 
 ## Firmware
 
