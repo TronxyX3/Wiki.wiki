@@ -1,4 +1,4 @@
-## Marlin RC5+
+## Marlin RC+
 
 * Install Arduino.cc IDE
 * Install Sanguino, add this to board manager url in preferences https://raw.githubusercontent.com/Lauszus/Sanguino/master/package_lauszus_sanguino_index.json
