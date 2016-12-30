@@ -12,3 +12,9 @@
 * Install Sanguino, add this to board manager url in preferences https://raw.githubusercontent.com/Lauszus/Sanguino/master/package_lauszus_sanguino_index.json
 * Go to board manager find Sanguino and Install board
 * Select Sanguino board, then select Atmega1284p/16 Mhz
+
+## Latest Tronxy Marlin
+
+* Marlin RC8 for Tronxy X3 Autolevel https://github.com/TronxyX3/Marlin/tree/Tronxy_X3_Marlin_RC8 
+* Marlin RCBugFix for Tronxy X3 Autolevel https://github.com/TronxyX3/Marlin/tree/Tronxy_X3_Marlin_RCBugFix
+* Marlin 1.0.2-2 (latest stable marlin) for Tronxy X3 Autolevel https://github.com/TronxyX3/Marlin/tree/Tronxy_X3_Marlin_1.0.x
