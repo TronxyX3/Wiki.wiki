@@ -25,6 +25,7 @@ Nozzle Diameter: 0.4 mm
 * Troubleshooting print - https://all3dp.com/common-3d-printing-problems-3d-printer-troubleshooting-guide/
 * Troubleshooting print (nice, summarized) - https://www.simplify3d.com/support/print-quality-troubleshooting/#not-extruding-enough-plastic
 * Cleaning out clogged nozzle - https://m.youtube.com/watch?v=g8uvh6kvr54
+* Get perfect extruder temperature - https://www.youtube.com/watch?v=FSOPsRiiOZk
 
 ## Firmware
 
