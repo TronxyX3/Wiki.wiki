@@ -1,6 +1,6 @@
 ## Marlin RC+
 
-* Install Arduino.cc IDE
+* Install Arduino.cc IDE Latest version
 * Install Sanguino, add this to board manager url in preferences https://raw.githubusercontent.com/Lauszus/Sanguino/master/package_lauszus_sanguino_index.json
 * Go to board manager find Sanguino and Install board
 * Select Sanguino board, then select Atmega1284p/16 Mhz
