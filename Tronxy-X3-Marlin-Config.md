@@ -2,7 +2,16 @@ Configuration.h variable that differs from original Marlin
 
 ```
 
-#define BED_MAXTEMP 		130
+#ifndef MOTHERBOARD
+#define MOTHERBOARD 			63 //or Melzi
+#endif
+
+#define	ADC_KEYPAD			1
+#define DISPLAY_START_PAGE		1
+#define	EPR_MAGIC_ADDR			0
+#define EPR_MAGIC_ID			86
+
+#define BED_MAXTEMP 	    130
 #define EXTRUDE_MINTEMP     150
 
 const bool X_MIN_ENDSTOP_INVERTING = true; 
