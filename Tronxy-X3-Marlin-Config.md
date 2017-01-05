@@ -3,7 +3,7 @@ Configuration.h variable that differs from original Marlin
 ```
 
 #ifndef MOTHERBOARD
-#define MOTHERBOARD 			63 //or Melzi
+#define MOTHERBOARD 		63 //or Melzi
 #endif
 
 #define	ADC_KEYPAD	        1
