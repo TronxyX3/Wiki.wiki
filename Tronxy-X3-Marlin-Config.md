@@ -6,7 +6,7 @@ Configuration.h variable that differs from original Marlin
 #define MOTHERBOARD 			63 //or Melzi
 #endif
 
-#define	ADC_KEYPAD		1
+#define	ADC_KEYPAD	        1
 #define DISPLAY_START_PAGE	1
 #define	EPR_MAGIC_ADDR		0
 #define EPR_MAGIC_ID		86
