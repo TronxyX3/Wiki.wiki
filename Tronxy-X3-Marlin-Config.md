@@ -46,17 +46,16 @@ const bool Z_MAX_ENDSTOP_INVERTING = false;
 #define Z_RAISE_BEFORE_PROBING            10
 #define Z_RAISE_BETWEEN_PROBINGS          2
 
-
 #define Z_SAFE_HOMING_X_POINT (X_MAX_POS/2)
 #define Z_SAFE_HOMING_Y_POINT (Y_MAX_POS/2)
 
-#define DEFAULT_AXIS_STEPS_PER_UNIT   {100, 100, 400,90}                // default steps per unit for P802
-#define DEFAULT_MAX_FEEDRATE          {400, 400, 4, 50}             // (mm/sec)
-#define DEFAULT_MAX_ACCELERATION      {3000,3000,1000,5000}             // X, Y, Z, E maximum start speed for accelerated moves. E default values are good for Skeinforge 40+, for older versions raise them a lot.
-#define DEFAULT_ACCELERATION          1000                              // X, Y, Z and E max acceleration in mm/s^2 for printing moves
-#define DEFAULT_RETRACT_ACCELERATION  3000                              // X, Y, Z and E max acceleration in mm/s^2 for retracts
+#define DEFAULT_AXIS_STEPS_PER_UNIT   {100, 100, 400,90} // default steps per unit for P802
+#define DEFAULT_MAX_FEEDRATE          {400, 400, 4, 50}  // (mm/sec)
+#define DEFAULT_MAX_ACCELERATION      {3000,3000,1000,5000} // X, Y, Z, E maximum start speed for accelerated moves. E default values are good for Skeinforge 40+, for older versions raise them a lot.
+#define DEFAULT_ACCELERATION          1000 // X, Y, Z and E max acceleration in mm/s^2 for printing moves
+#define DEFAULT_RETRACT_ACCELERATION  3000 // X, Y, Z and E max acceleration in mm/s^2 for retracts
 
-#define Z_PROBE_OFFSET_RANGE_MAX          0
+#define Z_PROBE_OFFSET_RANGE_MAX 		0
 #define REPRAPWORLD_KEYPAD
 #define REPRAPWORLD_KEYPAD_MOVE_STEP 5.0
 #define ENCODER_PULSES_PER_STEP			1
