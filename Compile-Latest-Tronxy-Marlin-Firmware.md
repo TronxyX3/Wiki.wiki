@@ -13,7 +13,7 @@
 * Go to board manager find Sanguino and Install board
 * Select Sanguino board, then select Atmega1284p/16 Mhz
 
-## Firmware for Tronxy Marlin
+## Unofficial Firmware for Tronxy Marlin
 
 * Marlin RC8 for Tronxy X3 Autolevel - https://github.com/TronxyX3/Marlin/tree/Tronxy_X3_Marlin_RC8 
 * Marlin RCBugFix for Tronxy X3 Autolevel - https://github.com/TronxyX3/Marlin/tree/Tronxy_X3_Marlin_RCBugFix
