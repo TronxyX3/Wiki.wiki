@@ -48,8 +48,8 @@ Nozzle Diameter: 0.4 mm
 * Thumbwheel for M3 nut - http://www.thingiverse.com/thing:1828326
 * E3d v6 openbuilds large gantry support with pl-08n sensor  - http://www.thingiverse.com/thing:1902194
 * Tronxy X3 Legs - https://www.thingiverse.com/thing:1979601
-* X Belt Tensioner by Eric Flies (must have!) - http://www.thingiverse.com/thing:2008058
-
+* X Belt Tensioner by Eric Flies - http://www.thingiverse.com/thing:2008058
+* X Belt Tensioner by  iDig3d - http://www.thingiverse.com/thing:2020468
 ## General Mod
 
 * Fix Belt tensioner issues from sloppy design - https://www.facebook.com/media/set/?set=oa.1230893086965885&type=1
