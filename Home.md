@@ -49,8 +49,9 @@ Nozzle Diameter: 0.4 mm
 * E3d v6 openbuilds large gantry support with pl-08n sensor  - http://www.thingiverse.com/thing:1902194
 * Tronxy X3 Legs - https://www.thingiverse.com/thing:1979601
 * X Belt Tensioner by Eric Flies - http://www.thingiverse.com/thing:2008058
-* X Belt Tensioner by  iDig3d - http://www.thingiverse.com/thing:2020468
 * X Belt Tensioner with adjustable Z limit switch by  J Alvarez - http://www.thingiverse.com/thing:2011199
+* X Belt Tensioner by iDig3d (inspired and improved from Eric Flies version ) - http://www.thingiverse.com/thing:2020468
+* Y Belt Tensioner by iDig3d - http://www.thingiverse.com/thing:2021999
 
 ## General Mod
 
