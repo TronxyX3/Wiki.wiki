@@ -52,6 +52,7 @@ Nozzle Diameter: 0.4 mm
 * X Belt Tensioner with adjustable Z limit switch by  J Alvarez - http://www.thingiverse.com/thing:2011199
 * X Belt Tensioner by iDig3d (inspired and improved from Eric Flies version ) - http://www.thingiverse.com/thing:2020468
 * Y Belt Tensioner by iDig3d - http://www.thingiverse.com/thing:2021999
+* Y Carriage stabilizer - http://www.thingiverse.com/thing:2011758
 
 ## General Mod
 
