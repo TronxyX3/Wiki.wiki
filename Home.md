@@ -29,10 +29,8 @@ Nozzle Diameter: 0.4 mm
 
 ## Firmware
 
-* Backup Current Melzi Firmware - http://forums.reprap.org/read.php?13,615584
+* Backup Current Melzi Firmware - https://github.com/TronxyX3/Wiki/wiki/Backup-and-Restore-Firmware
 * Tronxy X3 Autolevel (Marlin) Firmware - https://github.com/TronxyX3/TronxyX3_MarlinV1_Autolevel
-* Tronxy X3 Autolevel (Marlin) HEX File (dumped from board) - https://raw.githubusercontent.com/TronxyX3/Tronxy_X3A_Files/master/TronxyX3_Autolevel_Marlin.hex
-
 * Tronxy X3 non Autolevel (Repetier) Firmware - https://github.com/TronxyX3/tronxy-x3-repetier-firmware
 
 ## Manual
