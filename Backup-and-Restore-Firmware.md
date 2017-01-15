@@ -4,6 +4,18 @@
 ![](https://i.imgur.com/0nDYtEv.jpg)
 
 
+## Arduino Uno as ISP Pinout
+
+```
+Arduino – USBasp
+5V ---- 2
+GND ——– 10
+13 ———— 7 (SCK)
+12 ———- 9 (MISO)
+11 ———- 1 (MOSI)
+10 ——— 5 (RESET)
+```
+
 ## Backup EEPROM and FIRMWARE
 
 ### backup eeprom
