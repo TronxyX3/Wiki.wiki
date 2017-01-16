@@ -52,6 +52,8 @@ Nozzle Diameter: 0.4 mm
 * Y Belt Tensioner by iDig3d - http://www.thingiverse.com/thing:2021999
 * Y Carriage stabilizer - http://www.thingiverse.com/thing:2011758
 * Z Brackets with Mount Plates - http://www.thingiverse.com/thing:1982008
+
+
 ## General Mod
 
 * Fix Belt tensioner issues from sloppy design - https://www.facebook.com/media/set/?set=oa.1230893086965885&type=1
