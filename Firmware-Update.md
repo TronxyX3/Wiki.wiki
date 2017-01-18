@@ -4,8 +4,6 @@ Start with printer off, and unplug your usb cable
 
 ![](/assets/screenshot_381.png)
 
-
-
 1. Move the jumper on your melzi board to USB power so that it would connect** 2 and 3** like the picture above
 2. Unplug mini sd card
 3. Plug Usb cable to your computer and printer
