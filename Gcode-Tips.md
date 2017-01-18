@@ -1,3 +1,5 @@
+## Prime Nozzle
+
 Tips from Eric Flies: i good tip... to start your print to prime the nozzle works like a charm. just put it at the end of your start script ... enjoy
 
 ```
