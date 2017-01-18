@@ -7,6 +7,11 @@
 5. Go to board manager find **Sanguino** and click **Install board**
 6. Go to Tools -> board -> and Select **Sanguino** board, then select **Atmega1284p/16 Mhz**
 7. Download Firmware for your Tronxy X3 printer depend of what type you have from the list below
+8. Look for .ino file, open it with arduino
+9. Click upload button
+10. Unplug usb
+11. move back jumper from USB power
+12. Plug mini sd card
 
 ## Unofficial Firmware for Tronxy Marlin
 
