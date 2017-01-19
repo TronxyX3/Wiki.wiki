@@ -10,9 +10,9 @@ Starts with printer off, and unplug your usb cable
 4. Install Arduino IDE Latest version [http://arduino.cc](http://arduino.cc)
 5. open Arduino IDE, go to file -&gt; preferences and add this url to board manager url `https://raw.githubusercontent.com/Lauszus/Sanguino/master/package_lauszus_sanguino_index.json`
 6. Go to **Tools -&gt; board -&gt; board manager** click on search box and find **Sanguino** and then click **Install board**
-7. Go to **Tools -&gt; board -&gt; **and Select **Sanguino** board, then select **Atmega1284p/16 Mhz**
+7. Go to **Tools -&gt; board -&gt; and Select Sanguino** board, then select **Atmega1284p/16 Mhz**
 8. Download Firmware for your Tronxy X3 printer depending on what type you have from the list below
-9. Look for** .ino** file, open it with Arduino IDE
+9. Look for file with **.ino** extension, open it with Arduino IDE
 10. Click Upload button, wait until it finished
 11. move back jumper from USB power so it will connected to **1 and 2**
 12. Plug mini sd card
