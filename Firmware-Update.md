@@ -13,10 +13,10 @@ Starts with printer off, and unplug your usb cable
 7. Go to **Tools -&gt; board -&gt; **and Select **Sanguino** board, then select **Atmega1284p/16 Mhz**
 8. Download Firmware for your Tronxy X3 printer depending on what type you have from the list below
 9. Look for** .ino** file, open it with Arduino IDE
-10. Click Upload button
-11. Unplug usb
-12. move back jumper from USB power so it will connected to **1 and 2**
-13. Plug mini sd card
+10. Click Upload button, wait until it finished
+11. move back jumper from USB power so it will connected to **1 and 2**
+12. Plug mini sd card
+13. Turn on printer and see if the new firmware is working.
 
 ## Unofficial Firmware for Tronxy Marlin
 
