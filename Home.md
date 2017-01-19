@@ -71,6 +71,10 @@ Nozzle Diameter: 0.4 mm
 * Z Mount - http://www.thingiverse.com/thing:1939046
 * Y Mount - http://www.thingiverse.com/thing:1950711
 
+## Gcode Tips
+
+* https://github.com/TronxyX3/Wiki/wiki/Gcode-Tips
+
 ## User Group
 
 * Tronxy X3 FB User Group - https://www.facebook.com/groups/1119103791478149/
