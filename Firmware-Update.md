@@ -4,7 +4,7 @@
 
 Start with printer off, and unplug your usb cable
 
-1. Move the jumper on your melzi board to USB power so that it would connect ** 2 and 3** like the picture above
+1. Move the jumper on your melzi board to USB power so that it would connect ** 2 and 3 ** like the picture above
 2. Unplug mini sd card
 3. Plug Usb cable to your computer and printer
 4. Install Arduino IDE Latest version [http://arduino.cc](http://arduino.cc)
