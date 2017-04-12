@@ -74,7 +74,7 @@ Nozzle Diameter: 0.4 mm
 * Z Mount - [http://www.thingiverse.com/thing:1939046](http://www.thingiverse.com/thing:1939046)
 * Y Mount - [http://www.thingiverse.com/thing:1950711](http://www.thingiverse.com/thing:1950711)
 
-## General 3D Printing Tips
+## Troubleshooting/General 3D Printing Tips
 
 * Bed Leveling \(need to do this even you have autolevel\) - [https://www.youtube.com/watch?v=ED1Gxvw2Rmw](https://www.youtube.com/watch?v=ED1Gxvw2Rmw)
 * Bed Leveling & Adhesion - [https://www.youtube.com/shared?ci=6Q-KUbrzR-E](https://www.youtube.com/shared?ci=6Q-KUbrzR-E)
