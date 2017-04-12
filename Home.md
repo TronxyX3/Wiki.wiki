@@ -87,7 +87,7 @@ Nozzle Diameter: 0.4 mm
 ## User Group
 
 * Tronxy X3 FB User Group - [https://www.facebook.com/groups/1119103791478149/](https://www.facebook.com/groups/1119103791478149/)
-* Thingiverse - [http://www.thingiverse.com/tag:Tronxy\_X3](http://www.thingiverse.com/tag:Tronxy_X3)
+* Tronxy X3 Things in Thingiverse - [http://www.thingiverse.com/tag:Tronxy\_X3](http://www.thingiverse.com/tag:Tronxy_X3)
 * Tronxy X3 Forum on cncheaven - [http://cncheaven.com/forumdisplay.php?fid=23](http://cncheaven.com/forumdisplay.php?fid=23)
 
 
