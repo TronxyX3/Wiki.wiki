@@ -1,4 +1,4 @@
-## Firmware Update Steps
+## Firmware Update Steps \(translated from the pdf manual but this is not working\)
 
 ![](screenshot_381.png)
 
