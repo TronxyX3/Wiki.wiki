@@ -52,6 +52,7 @@ Nozzle Diameter: 0.4 mm
 * Y Belt Tensioner by iDig3d - [http://www.thingiverse.com/thing:2021999](http://www.thingiverse.com/thing:2021999)
 * Y Carriage stabilizer - [http://www.thingiverse.com/thing:2011758](http://www.thingiverse.com/thing:2011758)
 * Z Brackets with Mount Plates - [http://www.thingiverse.com/thing:1982008](http://www.thingiverse.com/thing:1982008)
+* TronXY X3 Z Axis Motor Fittung - [http://www.thingiverse.com/thing:2222104](http://www.thingiverse.com/thing:2222104)
 
 ## General Mod
 
