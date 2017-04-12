@@ -39,8 +39,8 @@ Nozzle Diameter: 0.4 mm
 
 ## Axis Upgrade
 
-* Tronxy X3 X-belt tensioner \(side\) - [http://www.thingiverse.com/thing:2020468](http://www.thingiverse.com/thing:2020468)
 * Tronxy X3 Y-belt tensioner \(front\) - [http://www.thingiverse.com/thing:2021999](http://www.thingiverse.com/thing:2021999)
+* Tronxy X3 X-belt tensioner \(side\) - [http://www.thingiverse.com/thing:2020468](http://www.thingiverse.com/thing:2020468)
 * Tronxy X3 Y Axis Bed Upgrade - [http://www.thingiverse.com/thing:2185364](http://www.thingiverse.com/thing:2185364)
 * TronXY X3 Z Axis Motor Fittung - [http://www.thingiverse.com/thing:2222104](http://www.thingiverse.com/thing:2222104)
 * Tronxy X3 Z Brackets with Mount Plates - [http://www.thingiverse.com/thing:1982008](http://www.thingiverse.com/thing:1982008)
