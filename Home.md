@@ -17,15 +17,9 @@ Print Accuracy: X/Y Axis: 0.012 mm, Z Axis 0.004 mm
 Nozzle Diameter: 0.4 mm
 ```
 
-## General 3D Printing Tips
+## Manual
 
-* Bed Leveling \(need to do this even you have autolevel\) - [https://www.youtube.com/watch?v=ED1Gxvw2Rmw](https://www.youtube.com/watch?v=ED1Gxvw2Rmw)
-* Bed Leveling & Adhesion - [https://www.youtube.com/shared?ci=6Q-KUbrzR-E](https://www.youtube.com/shared?ci=6Q-KUbrzR-E)
-* Fix common mistakes - [http://support.3dverkstan.se/article/23-a-visual-ultimaker-troubleshooting-guide](http://support.3dverkstan.se/article/23-a-visual-ultimaker-troubleshooting-guide)
-* Troubleshooting print - [https://all3dp.com/common-3d-printing-problems-3d-printer-troubleshooting-guide/](https://all3dp.com/common-3d-printing-problems-3d-printer-troubleshooting-guide/)
-* Troubleshooting print \(nice, summarized\) - [https://www.simplify3d.com/support/print-quality-troubleshooting/\#not-extruding-enough-plastic](https://www.simplify3d.com/support/print-quality-troubleshooting/#not-extruding-enough-plastic)
-* Cleaning out clogged nozzle - [https://m.youtube.com/watch?v=g8uvh6kvr54](https://m.youtube.com/watch?v=g8uvh6kvr54)
-* Get perfect extruder temperature - [https://www.youtube.com/watch?v=FSOPsRiiOZk](https://www.youtube.com/watch?v=FSOPsRiiOZk)
+* Tronxy X3A Manual \(from manufacturer\) - [https://github.com/TronxyX3/Tronxy\_X3A\_Files/](https://github.com/TronxyX3/Tronxy_X3A_Files/)
 
 ## Firmware
 
@@ -33,9 +27,9 @@ Nozzle Diameter: 0.4 mm
 * Original Tronxy X3 Autolevel \(Marlin\) Firmware - [https://github.com/TronxyX3/TronxyX3\_MarlinV1\_Autolevel](https://github.com/TronxyX3/TronxyX3_MarlinV1_Autolevel)
 * Original Tronxy X3 non Autolevel \(Repetier\) Firmware - [https://github.com/TronxyX3/tronxy-x3-repetier-firmware](https://github.com/TronxyX3/tronxy-x3-repetier-firmware)
 
-## Manual
+## Gcode Tips
 
-* Tronxy X3A Manual \(from manufacturer\) - [https://github.com/TronxyX3/Tronxy\_X3A\_Files/](https://github.com/TronxyX3/Tronxy_X3A_Files/)
+* [https://github.com/TronxyX3/Wiki/wiki/Gcode-Tips](#)
 
 ## Axis Upgrade
 
@@ -80,9 +74,15 @@ Nozzle Diameter: 0.4 mm
 * Z Mount - [http://www.thingiverse.com/thing:1939046](http://www.thingiverse.com/thing:1939046)
 * Y Mount - [http://www.thingiverse.com/thing:1950711](http://www.thingiverse.com/thing:1950711)
 
-## Gcode Tips
+## General 3D Printing Tips
 
-* [https://github.com/TronxyX3/Wiki/wiki/Gcode-Tips](https://github.com/TronxyX3/Wiki/wiki/Gcode-Tips)
+* Bed Leveling \(need to do this even you have autolevel\) - [https://www.youtube.com/watch?v=ED1Gxvw2Rmw](https://www.youtube.com/watch?v=ED1Gxvw2Rmw)
+* Bed Leveling & Adhesion - [https://www.youtube.com/shared?ci=6Q-KUbrzR-E](https://www.youtube.com/shared?ci=6Q-KUbrzR-E)
+* Fix common mistakes - [http://support.3dverkstan.se/article/23-a-visual-ultimaker-troubleshooting-guide](http://support.3dverkstan.se/article/23-a-visual-ultimaker-troubleshooting-guide)
+* Troubleshooting print - [https://all3dp.com/common-3d-printing-problems-3d-printer-troubleshooting-guide/](https://all3dp.com/common-3d-printing-problems-3d-printer-troubleshooting-guide/)
+* Troubleshooting print \(nice, summarized\) - [https://www.simplify3d.com/support/print-quality-troubleshooting/\#not-extruding-enough-plastic](https://www.simplify3d.com/support/print-quality-troubleshooting/#not-extruding-enough-plastic)
+* Cleaning out clogged nozzle - [https://m.youtube.com/watch?v=g8uvh6kvr54](https://m.youtube.com/watch?v=g8uvh6kvr54)
+* Get perfect extruder temperature - [https://www.youtube.com/watch?v=FSOPsRiiOZk](https://www.youtube.com/watch?v=FSOPsRiiOZk)
 
 ## User Group
 
