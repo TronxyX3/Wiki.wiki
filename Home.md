@@ -69,7 +69,7 @@ Nozzle Diameter: 0.4 mm
 * Smiley Slot for pulley - [https://www.facebook.com/media/set/?set=oa.1230899563631904&type=1](https://www.facebook.com/media/set/?set=oa.1230899563631904&type=1)
 * Add Glass Bed - [http://3dprinterwiki.info/wiki/wanhao-duplicator-i3/duplicator-i3-basic-mods/adding-a-glass-bed/](http://3dprinterwiki.info/wiki/wanhao-duplicator-i3/duplicator-i3-basic-mods/adding-a-glass-bed/)
 
-## 3D Printed Spareparts
+## Tronxy X3 Spareparts \(3d printed\)
 
 * Z Axis Holder Left - [https://github.com/TronxyX3/Tronxy\_X3\_Replacement\_Parts/blob/master/x3-l.stl](https://github.com/TronxyX3/Tronxy_X3_Replacement_Parts/blob/master/x3-l.stl)
 * Z Axis Holder Right - [https://github.com/TronxyX3/Tronxy\_X3\_Replacement\_Parts/blob/master/x3-r.stl](https://github.com/TronxyX3/Tronxy_X3_Replacement_Parts/blob/master/x3-r.stl)
