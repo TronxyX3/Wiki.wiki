@@ -8,7 +8,7 @@
  * pin 1 MISO (Melzi) on pin 12 (Arduino)
  * pin 3 SCk  (Melzi) on pin 13 (Arduino)
  * pin 5 Reset(Melzi) on pin 10 (Arduino)
- * pin 4 MOSI (Melzo) on pin 11 (Arduino)
+ * pin 4 MOSI (Melzi) on pin 11 (Arduino)
 ```
 
 ```
