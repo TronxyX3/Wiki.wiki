@@ -21,22 +21,17 @@ Nozzle Diameter: 0.4 mm
 
 * Tronxy X3A Manual \(from manufacturer\) - [https://github.com/TronxyX3/Tronxy\_X3A\_Files/](https://github.com/TronxyX3/Tronxy_X3A_Files/)
 
-## Official Firmware
+## Official Firmware Tronxy X3
 
 * Original Tronxy X3 Autolevel \(Marlin\) Firmware - [https://github.com/TronxyX3/TronxyX3\_MarlinV1\_Autolevel](https://github.com/TronxyX3/TronxyX3_MarlinV1_Autolevel)
 * Original Tronxy X3 non Autolevel \(Repetier\) Firmware - [https://github.com/TronxyX3/tronxy-x3-repetier-firmware](https://github.com/TronxyX3/tronxy-x3-repetier-firmware)
 * Backup Current Melzi Firmware \(not working\) - [https://github.com/TronxyX3/Wiki/wiki/Backup-and-Restore-Firmware](https://github.com/TronxyX3/Wiki/wiki/Backup-and-Restore-Firmware)
 
-## Unofficial Firmware
+## Unofficial Firmware Tronxy X3
 
-* Marlin 1.0.2-2 \(latest stable marlin\) for Tronxy X3 Autolevel - [https://github.com/TronxyX3/Marlin/tree/Tronxy\_X3\_Marlin\_1.0.x](https://github.com/TronxyX3/Marlin/tree/Tronxy_X3_Marlin_1.0.x)
-* Marlin RC8 \(dont use: has ringing issue\) for Tronxy X3 Autolevel - [https://github.com/TronxyX3/Marlin/tree/Tronxy\_X3\_Marlin\_RC8](https://github.com/TronxyX3/Marlin/tree/Tronxy_X3_Marlin_RC8) 
-* Marlin RCBugFix \(not stable\) for Tronxy X3 Autolevel - [https://github.com/TronxyX3/Marlin/tree/Tronxy\_X3\_Marlin\_RCBugFix](https://github.com/TronxyX3/Marlin/tree/Tronxy_X3_Marlin_RCBugFix)
-
-## Official Firmware for TronxyX3
-
-* X3A - Marlin 1.0.0 \(old default version\) from Tronxy - [https://github.com/TronxyX3/TronxyX3\_MarlinV1\_Autolevel](https://github.com/TronxyX3/TronxyX3_MarlinV1_Autolevel)
-* X3 - Repetier \(old default version\) - [https://github.com/TronxyX3/tronxy-x3-repetier-firmware](https://github.com/TronxyX3/tronxy-x3-repetier-firmware)
+* Marlin 1.0.2-2** \(recommended: latest stable marlin\) **for Tronxy X3 **Autolevel** - [https://github.com/TronxyX3/Marlin/tree/Tronxy\_X3\_Marlin\_1.0.x](https://github.com/TronxyX3/Marlin/tree/Tronxy_X3_Marlin_1.0.x)
+* Marlin RC8 **\(dont use: has ringing issue\)** for Tronxy X3 Autolevel - [https://github.com/TronxyX3/Marlin/tree/Tronxy\_X3\_Marlin\_RC8](https://github.com/TronxyX3/Marlin/tree/Tronxy_X3_Marlin_RC8) 
+* Marlin RCBugFix** \(not stable\)** for Tronxy X3 Autolevel - [https://github.com/TronxyX3/Marlin/tree/Tronxy\_X3\_Marlin\_RCBugFix](https://github.com/TronxyX3/Marlin/tree/Tronxy_X3_Marlin_RCBugFix)
 
 ## Gcode Tips
 
