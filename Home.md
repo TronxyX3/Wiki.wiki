@@ -29,9 +29,9 @@ Nozzle Diameter: 0.4 mm
 
 ## Unofficial Firmware
 
-* Marlin RC8 for Tronxy X3 Autolevel - [https://github.com/TronxyX3/Marlin/tree/Tronxy\_X3\_Marlin\_RC8](https://github.com/TronxyX3/Marlin/tree/Tronxy_X3_Marlin_RC8) 
-* Marlin RCBugFix for Tronxy X3 Autolevel - [https://github.com/TronxyX3/Marlin/tree/Tronxy\_X3\_Marlin\_RCBugFix](https://github.com/TronxyX3/Marlin/tree/Tronxy_X3_Marlin_RCBugFix)
 * Marlin 1.0.2-2 \(latest stable marlin\) for Tronxy X3 Autolevel - [https://github.com/TronxyX3/Marlin/tree/Tronxy\_X3\_Marlin\_1.0.x](https://github.com/TronxyX3/Marlin/tree/Tronxy_X3_Marlin_1.0.x)
+* Marlin RC8 \(dont use: has ringing issue\) for Tronxy X3 Autolevel - [https://github.com/TronxyX3/Marlin/tree/Tronxy\_X3\_Marlin\_RC8](https://github.com/TronxyX3/Marlin/tree/Tronxy_X3_Marlin_RC8) 
+* Marlin RCBugFix \(not stable\) for Tronxy X3 Autolevel - [https://github.com/TronxyX3/Marlin/tree/Tronxy\_X3\_Marlin\_RCBugFix](https://github.com/TronxyX3/Marlin/tree/Tronxy_X3_Marlin_RCBugFix)
 
 ## Official Firmware for TronxyX3
 
