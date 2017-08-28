@@ -18,6 +18,9 @@
 * Marlin RC8 for Tronxy X3 Autolevel - [https://github.com/TronxyX3/Marlin/tree/Tronxy\_X3\_Marlin\_RC8](https://github.com/TronxyX3/Marlin/tree/Tronxy_X3_Marlin_RC8) 
 * Marlin RCBugFix for Tronxy X3 Autolevel - [https://github.com/TronxyX3/Marlin/tree/Tronxy\_X3\_Marlin\_RCBugFix](https://github.com/TronxyX3/Marlin/tree/Tronxy_X3_Marlin_RCBugFix)
 * Marlin 1.0.2-2 \(latest stable marlin\) for Tronxy X3 Autolevel - [https://github.com/TronxyX3/Marlin/tree/Tronxy\_X3\_Marlin\_1.0.x](https://github.com/TronxyX3/Marlin/tree/Tronxy_X3_Marlin_1.0.x)
+
+## Official Marlin Tronxy X3A Firmware
+
 * Marlin 1.0.0 \(old default version\) from Tronxy - [https://github.com/TronxyX3/TronxyX3\_MarlinV1\_Autolevel](https://github.com/TronxyX3/TronxyX3_MarlinV1_Autolevel)
 
 for non autolevel please edit configure.h file
